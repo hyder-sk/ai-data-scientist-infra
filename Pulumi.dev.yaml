@@ -1,0 +1,7 @@
+encryptionsalt: v1:o2WpRBovJr8=:v1:9rOTHI7I3MeWGrPT:rhO2EY/Z5/Vqfgjdmcs3RriXa5fi6g==
+config:
+  ENV:accessKey:
+    secure: v1:Qn77nadx2OxPeR2o:8sczSOhlXOoCF/FsQdoC1Ufzy3UkNUkdD7Ux9pbbkODPV1M8
+  ENV:secretKey:
+    secure: v1:4tsNZUY3Q//M5ZOx:+9gNjmYF8OqhWonc4da/DdsXoWzg0aNfHimI6mGrsrIhzAB3VGYrMJwhZByUfz5uZH2ryGsS6xA=
+  ENV:region: us-east-1
