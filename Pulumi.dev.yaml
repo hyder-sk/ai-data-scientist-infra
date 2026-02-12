@@ -5,3 +5,6 @@ config:
   ENV:secretKey:
     secure: v1:4tsNZUY3Q//M5ZOx:+9gNjmYF8OqhWonc4da/DdsXoWzg0aNfHimI6mGrsrIhzAB3VGYrMJwhZByUfz5uZH2ryGsS6xA=
   ENV:region: us-east-1
+  ENV:dbPassword:
+    secure: v1:5UNHZ3wZ3ckVCNBN:ywDGkPW8xLWdM3ROrpxBovxj9Grx12Gg
+  ENV:keyPairName: bastion
