@@ -122,6 +122,7 @@ export function createVpc() {
     vpcId: vpc.id,
     publicSubnetIds: [publicSubnet1.id, publicSubnet2.id],
     privateSubnetIds: [privateSubnet1.id, privateSubnet2.id],
+    privateRouteTableId: privateRouteTable.id,
     publicSubnets: [publicSubnet1, publicSubnet2],
     privateSubnets: [privateSubnet1, privateSubnet2],
   };
